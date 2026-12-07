@@ -1,43 +1,36 @@
-# Hi there, I'm Justin Ezepue 👋
+# Justin Ezepue
 
-Software Engineering (Co-op) student at Ontario Tech University interested in software development, backend systems, AI, and digital system design.
+Software Engineering (B.Eng., Co-op) student at Ontario Tech University, with interests in full-stack development, backend engineering, software architecture and applied AI.
 
-Currently building projects and learning through:
+I build software that connects practical user requirements with reliable APIs, structured data and maintainable application design.
 
-- Java, Python, C++, SQL, VHDL
-- Data structures and algorithms
-- Backend development
-- Database systems
-- Digital logic and computer architecture
-- Machine learning and computational modeling
-- Git and collaborative development workflows
+## Featured Projects
 
-### Featured Projects
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| PRI-MO — IBM TechXchange Hackathon | Collaborative pull request analysis tool that identifies potential risk signals using GitHub API data and rule-based analysis. | React, Node.js, Express, GitHub API, Jest |
+| [Internship Recruitment System](https://github.com/AvatarAa/sofe3700-internship-recruitment) | Full-stack recruitment platform with role-based workflows, application tracking, reporting and external job search integration. | React, Express, PostgreSQL, REST APIs |
+| Cedar Campus AI Routing | Academic project exploring intelligent route planning through uniform-cost search, greedy search and A*. | Java, AI search algorithms |
+| Library Management System | Library search and management application using binary search trees, hash tables and performance benchmarking. | Java, data structures |
+| Neural Network Classification | Feedforward neural network project exploring data preprocessing, classification and model evaluation. | Python, machine learning |
 
-📚 Library Management System
-- Built using Binary Search Trees and Hash Tables
-- Implemented fast ISBN lookup, title search, and benchmarking tools
+## Technical Skills
 
-🧠 Neural Network Classification Tool
-- Built a feedforward neural network in Python
-- Applied preprocessing and model evaluation techniques
+- **Languages:** Java, Python, JavaScript, C++, SQL, VHDL
+- **Frontend:** React, HTML, CSS
+- **Backend:** Node.js, Express, REST APIs
+- **Databases:** PostgreSQL, MySQL, relational database design
+- **Testing and tools:** Git, GitHub, Jest, Supertest, pgAdmin
+- **Engineering fundamentals:** Data structures, algorithms, software architecture and object-oriented design
 
-⚡ Digital Systems Architecture Projects
-- Designed and simulated 1-bit full adders, 4-bit adders, and 4-bit subtractors in VHDL
-- Tested functionality using simulation waveforms and structural modeling
+## Current Focus
 
-📋 Task Management System
-- Designed relational database schemas and backend functionality
-- Focused on data integrity and structured workflows
+- Backend and full-stack software engineering
+- Cloud and DevOps fundamentals
+- Distributed systems and scalable application architecture
+- Applied artificial intelligence
 
-### Currently Learning
+## Connect
 
-- Software architecture
-- AI systems
-- Low-level systems and computer architecture
-- Scalable backend design
-
-### Connect with me
-
-LinkedIn: www.linkedin.com/in/justin-ezepue-904781317  
-Email: justin.ezepue@ontariotechu.net
+- [LinkedIn](https://www.linkedin.com/in/justin-ezepue-904781317)
+- [Email](mailto:justin.ezepue@ontariotechu.net)
